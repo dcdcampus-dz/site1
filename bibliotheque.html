@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliothèque - Digital Campus Dz</title>
+    <link rel="stylesheet" href="styles-bibliotheque.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg class="logo-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <h1>Digital Campus Dz</h1>
+                </div>
+                
+                <nav class="nav-desktop">
+                    <a href="index.html">Accueil</a>
+                    <a href="cours.html">Nos Cours</a>
+                    <a href="forum.html">Forum</a>
+                    <a href="bibliotheque.html" class="active">Bibliothèque</a>
+                    <a href="index.html#contact">Contact</a>
+                </nav>
+                
+                <button class="menu-btn" id="menuBtn">
+                    <span class="menu-icon">☰</span>
+                </button>
+            </div>
+            
+            <nav class="nav-mobile" id="navMobile">
+                <a href="index.html">Accueil</a>
+                <a href="cours.html">Nos Cours</a>
+                <a href="forum.html">Forum</a>
+                <a href="bibliotheque.html">Bibliothèque</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">📚 Bibliothèque de Ressources</h1>
+            <p class="hero-subtitle">Des milliers de ressources gratuites pour accélérer votre apprentissage</p>
+            <div class="hero-search">
+                <input type="text" id="searchInput" placeholder="Rechercher un cours, un livre, un tutoriel...">
+                <button id="searchBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-icon">📖</div>
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Livres PDF</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">🎓</div>
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Cours complets</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">💻</div>
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Tutoriels</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">🔗</div>
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Ressources en ligne</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Algorithmique Section -->
+            <section class="resource-category" id="algorithmique">
+                <div class="category-header">
+                    <div class="category-title">
+                        <span class="category-icon">🔢</span>
+                        <h2>Algorithmique</h2>
+                    </div>
+                    <span class="resource-count">25 ressources</span>
+                </div>
+
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Introduction à l'Algorithmique (Cormen)</h3>
+                        <p>Le livre de référence mondial pour apprendre l'algorithmique de A à Z</p>
+                        <div class="resource-meta">
+                            <span>📄 1292 pages</span>
+                            <span>⭐ 4.8/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=Introduction+to+Algorithms+Cormen+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Algorithmes et Structures de Données</h3>
+                        <p>Cours complet avec exercices corrigés en français</p>
+                        <div class="resource-meta">
+                            <span>📄 320 pages</span>
+                            <span>⭐ 4.6/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=algorithmes+structures+données+cours+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>VisuAlgo - Visualisation d'Algorithmes</h3>
+                        <p>Plateforme interactive pour visualiser le fonctionnement des algorithmes</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://visualgo.net" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Exercices d'Algorithmique Résolus</h3>
+                        <p>Plus de 100 exercices avec solutions détaillées</p>
+                        <div class="resource-meta">
+                            <span>📄 180 pages</span>
+                            <span>⭐ 4.7/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=exercices+algorithmique+corrigés+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Python Section -->
+            <section class="resource-category" id="python">
+                <div class="category-header">
+                    <div class="category-title">
+                        <span class="category-icon">🐍</span>
+                        <h2>Python</h2>
+                    </div>
+                    <span class="resource-count">35 ressources</span>
+                </div>
+
+                <div class="resources-grid">
+                    <div class="resource-card featured">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Python pour les Nuls (2024)</h3>
+                        <p>Guide complet pour débutants, explications claires et exemples pratiques</p>
+                        <div class="resource-meta">
+                            <span>📄 450 pages</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=Python+pour+les+nuls+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Automate the Boring Stuff with Python</h3>
+                        <p>Apprenez Python en automatisant des tâches du quotidien</p>
+                        <div class="resource-meta">
+                            <span>📄 504 pages</span>
+                            <span>⭐ 4.8/5</span>
+                        </div>
+                        <a href="https://automatetheboringstuff.com" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>Documentation Officielle Python</h3>
+                        <p>La référence complète du langage Python en français</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 5.0/5</span>
+                        </div>
+                        <a href="https://docs.python.org/fr/3/" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Python Crash Course (3rd Edition)</h3>
+                        <p>Apprentissage accéléré avec projets pratiques</p>
+                        <div class="resource-meta">
+                            <span>📄 552 pages</span>
+                            <span>⭐ 4.7/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=Python+Crash+Course+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>Real Python - Tutoriels</h3>
+                        <p>Des centaines de tutoriels Python de qualité professionnelle</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://realpython.com" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Apprendre Python en 15 jours</h3>
+                        <p>Cours intensif pour maîtriser les bases rapidement</p>
+                        <div class="resource-meta">
+                            <span>📄 280 pages</span>
+                            <span>⭐ 4.5/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=apprendre+python+débutant+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Data Science Section -->
+            <section class="resource-category" id="data-science">
+                <div class="category-header">
+                    <div class="category-title">
+                        <span class="category-icon">📊</span>
+                        <h2>Data Science & Machine Learning</h2>
+                    </div>
+                    <span class="resource-count">40 ressources</span>
+                </div>
+
+                <div class="resources-grid">
+                    <div class="resource-card featured">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Hands-On Machine Learning (Aurélien Géron)</h3>
+                        <p>Le meilleur livre pour apprendre le ML avec Scikit-Learn et TensorFlow</p>
+                        <div class="resource-meta">
+                            <span>📄 851 pages</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=Hands-On+Machine+Learning+Geron+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Python for Data Analysis (Wes McKinney)</h3>
+                        <p>Guide complet sur Pandas par le créateur de la bibliothèque</p>
+                        <div class="resource-meta">
+                            <span>📄 544 pages</span>
+                            <span>⭐ 4.8/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=Python+for+Data+Analysis+McKinney+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>Kaggle Learn - Data Science</h3>
+                        <p>Cours interactifs gratuits sur Kaggle</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://www.kaggle.com/learn" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Introduction to Statistical Learning</h3>
+                        <p>Statistiques et ML expliqués simplement</p>
+                        <div class="resource-meta">
+                            <span>📄 607 pages</span>
+                            <span>⭐ 4.8/5</span>
+                        </div>
+                        <a href="https://www.statlearning.com" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>Google Machine Learning Crash Course</h3>
+                        <p>Cours gratuit de Google sur le Machine Learning</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.7/5</span>
+                        </div>
+                        <a href="https://developers.google.com/machine-learning/crash-course" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Deep Learning (Ian Goodfellow)</h3>
+                        <p>LA référence pour le Deep Learning</p>
+                        <div class="resource-meta">
+                            <span>📄 800 pages</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://www.deeplearningbook.org" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bureautique Section -->
+            <section class="resource-category" id="bureautique">
+                <div class="category-header">
+                    <div class="category-title">
+                        <span class="category-icon">💼</span>
+                        <h2>Bureautique - Microsoft Office</h2>
+                    </div>
+                    <span class="resource-count">30 ressources</span>
+                </div>
+
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Excel 2024 - Guide Complet</h3>
+                        <p>Formules, tableaux croisés, macros et VBA expliqués</p>
+                        <div class="resource-meta">
+                            <span>📄 420 pages</span>
+                            <span>⭐ 4.8/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=excel+guide+complet+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Word 2024 - Maîtrise Complète</h3>
+                        <p>De la mise en page simple aux documents professionnels</p>
+                        <div class="resource-meta">
+                            <span>📄 280 pages</span>
+                            <span>⭐ 4.7/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=word+guide+complet+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>Microsoft Learn - Formation Gratuite</h3>
+                        <p>Formations officielles Microsoft gratuites</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://learn.microsoft.com/fr-fr/training/" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>PowerPoint - Présentations Impactantes</h3>
+                        <p>Design, animations et storytelling visuel</p>
+                        <div class="resource-meta">
+                            <span>📄 210 pages</span>
+                            <span>⭐ 4.6/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=powerpoint+guide+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type pdf">PDF</div>
+                        <h3>Excel VBA - Programmation</h3>
+                        <p>Automatisez vos tâches Excel avec VBA</p>
+                        <div class="resource-meta">
+                            <span>📄 350 pages</span>
+                            <span>⭐ 4.7/5</span>
+                        </div>
+                        <a href="https://www.google.com/search?q=excel+VBA+tutorial+PDF" target="_blank" class="download-btn">Télécharger</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>Excel Easy - Tutoriels Gratuits</h3>
+                        <p>Des centaines d'exemples Excel expliqués simplement</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.8/5</span>
+                        </div>
+                        <a href="https://www.excel-easy.com" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bonus Section -->
+            <section class="resource-category" id="bonus">
+                <div class="category-header">
+                    <div class="category-title">
+                        <span class="category-icon">🎁</span>
+                        <h2>Bonus - Ressources Utiles</h2>
+                    </div>
+                    <span class="resource-count">20 ressources</span>
+                </div>
+
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>GitHub - Hébergement de Code</h3>
+                        <p>Plateforme essentielle pour tout développeur</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 5.0/5</span>
+                        </div>
+                        <a href="https://github.com" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>Stack Overflow</h3>
+                        <p>La plus grande communauté de développeurs</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://stackoverflow.com" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>freeCodeCamp</h3>
+                        <p>Apprenez à coder gratuitement avec des projets</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <a href="https://www.freecodecamp.org" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+
+                    <div class="resource-card">
+                        <div class="resource-type link">LIEN</div>
+                        <h3>Codecademy</h3>
+                        <p>Cours interactifs de programmation</p>
+                        <div class="resource-meta">
+                            <span>🌐 En ligne</span>
+                            <span>⭐ 4.7/5</span>
+                        </div>
+                        <a href="https://www.codecademy.com" target="_blank" class="download-btn">Visiter</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-title">Digital Campus Dz</p>
+            <p class="footer-subtitle">Votre avenir numérique commence ici</p>
+            <p class="footer-copyright">© 2024 Digital Campus Dz. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script-bibliotheque.js"></script>
+</body>
+</html>

@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Cours - Digital Campus Dz</title>
+    <link rel="stylesheet" href="styles-cours.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg class="logo-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <h1>Digital Campus Dz</h1>
+                </div>
+                
+                <nav class="nav-desktop">
+                    <a href="index.html">Accueil</a>
+                    <a href="cours.html" class="active">Nos Cours</a>
+                    <a href="index.html#inscription">Inscription</a>
+                    <a href="index.html#contact">Contact</a>
+                </nav>
+                
+                <button class="menu-btn" id="menuBtn">
+                    <span class="menu-icon">☰</span>
+                </button>
+            </div>
+            
+            <nav class="nav-mobile" id="navMobile">
+                <a href="index.html">Accueil</a>
+                <a href="cours.html">Nos Cours</a>
+                <a href="index.html#inscription">Inscription</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Nos Formations Complètes</h1>
+            <p class="hero-subtitle">Développez vos compétences avec nos programmes de formation professionnels adaptés au marché algérien</p>
+        </div>
+    </section>
+
+    <!-- Filter Tabs -->
+    <section class="filters">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Tous les cours</button>
+                <button class="filter-tab" data-filter="algorithmique">Algorithmique</button>
+                <button class="filter-tab" data-filter="python">Python</button>
+                <button class="filter-tab" data-filter="data-science">Data Science</button>
+                <button class="filter-tab" data-filter="bureautique">Bureautique</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="courses-section">
+        <div class="container">
+            
+            <!-- Algorithmique -->
+            <div class="course-category" data-category="algorithmique">
+                <div class="category-header">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    <h2>Algorithmique - Les Fondamentaux</h2>
+                </div>
+                
+                <div class="course-intro">
+                    <p>Apprenez à penser comme un programmeur ! L'algorithmique est la base de toute programmation. Maîtrisez la logique et les structures de données pour résoudre n'importe quel problème informatique.</p>
+                </div>
+
+                <div class="course-modules">
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 1</span>
+                            <span class="module-duration">⏱ 8 heures</span>
+                        </div>
+                        <h3>Introduction à l'Algorithmique</h3>
+                        <ul>
+                            <li>Qu'est-ce qu'un algorithme ?</li>
+                            <li>Variables et types de données</li>
+                            <li>Opérateurs arithmétiques et logiques</li>
+                            <li>Structures de base : séquence, alternative, répétition</li>
+                            <li>Pseudo-code et organigrammes</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 2</span>
+                            <span class="module-duration">⏱ 10 heures</span>
+                        </div>
+                        <h3>Structures Conditionnelles</h3>
+                        <ul>
+                            <li>Instructions IF, ELSE, ELIF</li>
+                            <li>Conditions multiples et imbriquées</li>
+                            <li>Opérateurs de comparaison</li>
+                            <li>Switch/Case (sélection multiple)</li>
+                            <li>Exercices pratiques et cas d'usage</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 3</span>
+                            <span class="module-duration">⏱ 12 heures</span>
+                        </div>
+                        <h3>Boucles et Itérations</h3>
+                        <ul>
+                            <li>Boucle POUR (FOR)</li>
+                            <li>Boucle TANT QUE (WHILE)</li>
+                            <li>Boucle RÉPÉTER JUSQU'À</li>
+                            <li>Boucles imbriquées</li>
+                            <li>Break et Continue</li>
+                            <li>Optimisation des boucles</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 4</span>
+                            <span class="module-duration">⏱ 15 heures</span>
+                        </div>
+                        <h3>Tableaux et Structures de Données</h3>
+                        <ul>
+                            <li>Tableaux à une dimension (vecteurs)</li>
+                            <li>Tableaux à deux dimensions (matrices)</li>
+                            <li>Parcours de tableaux</li>
+                            <li>Recherche et tri (bubble sort, selection sort)</li>
+                            <li>Chaînes de caractères</li>
+                            <li>Introduction aux listes et dictionnaires</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 5</span>
+                            <span class="module-duration">⏱ 10 heures</span>
+                        </div>
+                        <h3>Fonctions et Procédures</h3>
+                        <ul>
+                            <li>Concept de modularité</li>
+                            <li>Déclaration et appel de fonctions</li>
+                            <li>Paramètres et valeurs de retour</li>
+                            <li>Portée des variables (locale/globale)</li>
+                            <li>Récursivité</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Projet Final</span>
+                            <span class="module-duration">⏱ 10 heures</span>
+                        </div>
+                        <h3>Projet Pratique</h3>
+                        <ul>
+                            <li>Conception d'un système de gestion</li>
+                            <li>Analyse du problème</li>
+                            <li>Conception de l'algorithme</li>
+                            <li>Implémentation en pseudo-code</li>
+                            <li>Tests et validation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="course-benefits">
+                    <h3>🎯 Ce que vous allez maîtriser :</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">✓ Logique de programmation</div>
+                        <div class="benefit-item">✓ Résolution de problèmes</div>
+                        <div class="benefit-item">✓ Structures de contrôle</div>
+                        <div class="benefit-item">✓ Optimisation d'algorithmes</div>
+                        <div class="benefit-item">✓ Pseudo-code professionnel</div>
+                        <div class="benefit-item">✓ Préparation aux langages</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Python -->
+            <div class="course-category" data-category="python">
+                <div class="category-header">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    <h2>Python - De Débutant à Avancé</h2>
+                </div>
+                
+                <div class="course-intro">
+                    <p>Python est le langage le plus demandé au monde ! Utilisé en développement web, IA, data science et automatisation. Commencez votre carrière avec Python !</p>
+                </div>
+
+                <div class="course-modules">
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 1</span>
+                            <span class="module-duration">⏱ 6 heures</span>
+                        </div>
+                        <h3>Démarrage avec Python</h3>
+                        <ul>
+                            <li>Installation Python et environnement</li>
+                            <li>Premier programme Hello World</li>
+                            <li>Variables et types de données</li>
+                            <li>Input/Output entrées sorties</li>
+                            <li>Commentaires et conventions PEP 8</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 2</span>
+                            <span class="module-duration">⏱ 10 heures</span>
+                        </div>
+                        <h3>Structures de Contrôle</h3>
+                        <ul>
+                            <li>Conditions if elif else</li>
+                            <li>Opérateurs de comparaison logiques</li>
+                            <li>Boucles for et while</li>
+                            <li>Range et enumerate</li>
+                            <li>Break continue pass</li>
+                            <li>Compréhensions de listes</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 3</span>
+                            <span class="module-duration">⏱ 12 heures</span>
+                        </div>
+                        <h3>Structures de Données</h3>
+                        <ul>
+                            <li>Listes création manipulation</li>
+                            <li>Tuples immutabilité</li>
+                            <li>Dictionnaires clés valeurs</li>
+                            <li>Sets ensembles</li>
+                            <li>Méthodes intégrées</li>
+                            <li>Slicing et indexation</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 4</span>
+                            <span class="module-duration">⏱ 14 heures</span>
+                        </div>
+                        <h3>Programmation Orientée Objet</h3>
+                        <ul>
+                            <li>Classes et objets</li>
+                            <li>Attributs et méthodes</li>
+                            <li>Constructeur __init__</li>
+                            <li>Encapsulation</li>
+                            <li>Héritage et polymorphisme</li>
+                            <li>Méthodes spéciales magic methods</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Projets</span>
+                            <span class="module-duration">⏱ 20 heures</span>
+                        </div>
+                        <h3>Applications Réelles</h3>
+                        <ul>
+                            <li>Calculatrice avancée</li>
+                            <li>Gestion de contacts</li>
+                            <li>Jeux pendu morpion</li>
+                            <li>Web scraper</li>
+                            <li>Automatisation de tâches</li>
+                            <li>API REST avec Flask</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="course-benefits">
+                    <h3>🚀 Compétences acquises :</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">✓ Maîtrise Python</div>
+                        <div class="benefit-item">✓ POO avancée</div>
+                        <div class="benefit-item">✓ Manipulation fichiers</div>
+                        <div class="benefit-item">✓ Création d'applications</div>
+                        <div class="benefit-item">✓ Web scraping</div>
+                        <div class="benefit-item">✓ Portfolio projets</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Data Science -->
+            <div class="course-category" data-category="data-science">
+                <div class="category-header">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                    </svg>
+                    <h2>Data Science Machine Learning</h2>
+                </div>
+                
+                <div class="course-intro">
+                    <p>Devenez Data Scientist ! Analysez visualisez et créez des modèles prédictifs. Le métier le plus recherché du 21ème siècle.</p>
+                </div>
+
+                <div class="course-modules">
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 1</span>
+                            <span class="module-duration">⏱ 15 heures</span>
+                        </div>
+                        <h3>NumPy et Pandas</h3>
+                        <ul>
+                            <li>Arrays NumPy calcul numérique</li>
+                            <li>Series et DataFrames Pandas</li>
+                            <li>Manipulation de données</li>
+                            <li>Nettoyage valeurs manquantes</li>
+                            <li>Groupby et agrégation</li>
+                            <li>Import Export CSV Excel SQL</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 2</span>
+                            <span class="module-duration">⏱ 18 heures</span>
+                        </div>
+                        <h3>Visualisation de Données</h3>
+                        <ul>
+                            <li>Matplotlib graphiques base</li>
+                            <li>Seaborn visualisations stats</li>
+                            <li>Plotly graphiques interactifs</li>
+                            <li>Barres lignes scatter heatmaps</li>
+                            <li>Corrélations et distributions</li>
+                            <li>Dashboards storytelling</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 3</span>
+                            <span class="module-duration">⏱ 25 heures</span>
+                        </div>
+                        <h3>Machine Learning</h3>
+                        <ul>
+                            <li>Scikit-learn</li>
+                            <li>Régression linéaire logistique</li>
+                            <li>KNN Decision Trees Random Forest</li>
+                            <li>SVM K-Means Clustering</li>
+                            <li>PCA Analyse composantes</li>
+                            <li>Cross validation tuning</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Module 4</span>
+                            <span class="module-duration">⏱ 15 heures</span>
+                        </div>
+                        <h3>Deep Learning</h3>
+                        <ul>
+                            <li>Réseaux de neurones</li>
+                            <li>TensorFlow et Keras</li>
+                            <li>Perceptron MLP</li>
+                            <li>Fonctions activation</li>
+                            <li>Backpropagation optimizers</li>
+                            <li>Régularisation overfitting</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">Projets</span>
+                            <span class="module-duration">⏱ 30 heures</span>
+                        </div>
+                        <h3>Portfolio Projets</h3>
+                        <ul>
+                            <li>Analyse exploratoire données</li>
+                            <li>Prédiction prix immobiliers</li>
+                            <li>Classification spam emails</li>
+                            <li>Système recommandation</li>
+                            <li>Analyse sentiment Twitter</li>
+                            <li>Dashboard interactif</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="course-benefits">
+                    <h3>💼 Débouchés professionnels :</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">✓ Data Scientist</div>
+                        <div class="benefit-item">✓ ML Engineer</div>
+                        <div class="benefit-item">✓ Data Analyst</div>
+                        <div class="benefit-item">✓ BI Specialist</div>
+                        <div class="benefit-item">✓ AI Engineer</div>
+                        <div class="benefit-item">✓ Research Scientist</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bureautique -->
+            <div class="course-category" data-category="bureautique">
+                <div class="category-header">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                    </svg>
+                    <h2>Bureautique - Pack Office Complet</h2>
+                </div>
+                
+                <div class="course-intro">
+                    <p>Maîtrisez les outils essentiels du monde professionnel ! Microsoft Office est indispensable dans tous les secteurs.</p>
+                </div>
+
+                <div class="course-modules">
+                    <div class="module-card featured">
+                        <div class="module-header">
+                            <span class="module-number">📝 Word</span>
+                            <span class="module-duration">⏱ 25 heures</span>
+                        </div>
+                        <h3>Traitement de Texte Pro</h3>
+                        <ul>
+                            <li>Mise en forme avancée styles thèmes</li>
+                            <li>Tableaux et graphiques</li>
+                            <li>En-têtes pieds de page numérotation</li>
+                            <li>Table des matières automatique</li>
+                            <li>Publipostage mailing</li>
+                            <li>Révision commentaires suivi</li>
+                            <li>Documents longs rapports mémoires</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card featured">
+                        <div class="module-header">
+                            <span class="module-number">📊 Excel</span>
+                            <span class="module-duration">⏱ 40 heures</span>
+                        </div>
+                        <h3>Tableur et Analyse de Données</h3>
+                        <ul>
+                            <li>Formules et fonctions avancées</li>
+                            <li>RECHERCHEV SI SOMME.SI NB.SI</li>
+                            <li>Tableaux croisés dynamiques TCD</li>
+                            <li>Graphiques et visualisations</li>
+                            <li>Mise en forme conditionnelle</li>
+                            <li>Macros VBA automatisation</li>
+                            <li>Analyse de données Power Query</li>
+                            <li>Tableaux de bord dashboards</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card featured">
+                        <div class="module-header">
+                            <span class="module-number">📽️ PowerPoint</span>
+                            <span class="module-duration">⏱ 20 heures</span>
+                        </div>
+                        <h3>Présentations Impactantes</h3>
+                        <ul>
+                            <li>Design et mise en page pro</li>
+                            <li>Animations et transitions</li>
+                            <li>SmartArt et diagrammes</li>
+                            <li>Intégration multimédia</li>
+                            <li>Masques de diapositives</li>
+                            <li>Présentations interactives</li>
+                            <li>Storytelling visuel</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">📧 Outlook</span>
+                            <span class="module-duration">⏱ 10 heures</span>
+                        </div>
+                        <h3>Gestion Emails et Agenda</h3>
+                        <ul>
+                            <li>Organisation emails dossiers règles</li>
+                            <li>Calendrier et planification</li>
+                            <li>Contacts et listes distribution</li>
+                            <li>Tâches et suivi projets</li>
+                            <li>Signatures et modèles</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">🌐 Teams</span>
+                            <span class="module-duration">⏱ 8 heures</span>
+                        </div>
+                        <h3>Collaboration à Distance</h3>
+                        <ul>
+                            <li>Réunions visio Teams</li>
+                            <li>Partage fichiers collaboration</li>
+                            <li>Canaux et équipes</li>
+                            <li>Intégration applications Office</li>
+                            <li>Bonnes pratiques télétravail</li>
+                        </ul>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header">
+                            <span class="module-number">💼 Projets</span>
+                            <span class="module-duration">⏱ 15 heures</span>
+                        </div>
+                        <h3>Cas Pratiques Entreprise</h3>
+                        <ul>
+                            <li>Rapport professionnel complet Word</li>
+                            <li>Tableau de bord gestion Excel</li>
+                            <li>Présentation commerciale PowerPoint</li>
+                            <li>Gestion planning projet</li>
+                            <li>Budget prévisionnel</li>
+                            <li>Certification TOSA préparation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="course-benefits">
+                    <h3>🏆 Certifications et Débouchés :</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">✓ Certification TOSA</div>
+                        <div class="benefit-item">✓ Assistant administratif</div>
+                        <div class="benefit-item">✓ Gestionnaire données</div>
+                        <div class="benefit-item">✓ Contrôleur gestion</div>
+                        <div class="benefit-item">✓ Chargé études</div>
+                        <div class="benefit-item">✓ Toute fonction tertiaire</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Prêt à commencer votre formation ?</h2>
+            <p>Inscrivez-vous maintenant et transformez votre avenir professionnel</p>
+            <a href="index.html#inscription" class="cta-button">S'inscrire Maintenant</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-title">Digital Campus Dz</p>
+            <p class="footer-subtitle">Votre avenir numérique commence ici</p>
+            <p class="footer-copyright">© 2024 Digital Campus Dz. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script-cours.js"></script>
+</body>
+</html>

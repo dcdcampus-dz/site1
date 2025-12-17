@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Campus Dz - Plateforme d'apprentissage en ligne</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg class="logo-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <h1>Digital Campus Dz</h1>
+                </div>
+                
+                <nav class="nav-desktop">
+                    <a href="#accueil">Accueil</a>
+                    <a href="cours.html">Nos Cours</a>
+                    <a href="forum.html">Forum</a>
+                    <a href="bibliotheque.html">Bibliothèque</a>
+                    <a href="#inscription">Inscription</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                
+                <button class="menu-btn" id="menuBtn">
+                    <span class="menu-icon">☰</span>
+                </button>
+            </div>
+            
+            <nav class="nav-mobile" id="navMobile">
+                <a href="#accueil">Accueil</a>
+                <a href="#cours">Nos Cours</a>
+                <a href="#inscription">Inscription</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <h2 class="hero-title">Bienvenue sur Digital Campus Dz</h2>
+            <p class="hero-subtitle">Votre plateforme d'apprentissage en ligne pour développer vos compétences numériques</p>
+            
+            <div class="stats">
+                <div class="stat-card">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <p class="stat-number" id="studentCount">0</p>
+                    <p class="stat-label">Étudiants inscrits</p>
+                </div>
+                <div class="stat-card">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="8" r="7"></circle>
+                        <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                    </svg>
+                    <p class="stat-number">4</p>
+                    <p class="stat-label">Formations disponibles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="cours" class="courses">
+        <div class="container">
+            <h2 class="section-title">Nos Formations</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <svg class="course-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    <h3>Algorithmique</h3>
+                    <p>Maîtrisez les bases de la logique de programmation</p>
+                </div>
+                
+                <div class="course-card">
+                    <svg class="course-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    <h3>Python</h3>
+                    <p>Apprenez le langage le plus demandé du marché</p>
+                </div>
+                
+                <div class="course-card">
+                    <svg class="course-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                    </svg>
+                    <h3>Data Science</h3>
+                    <p>Analysez et visualisez vos données</p>
+                </div>
+                
+                <div class="course-card">
+                    <svg class="course-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    <h3>Bureautique</h3>
+                    <p>Excel, Word, PowerPoint et plus encore</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="inscription" class="registration">
+        <div class="container">
+            <h2 class="section-title">Formulaire d'Inscription</h2>
+            
+            <div id="successMessage" class="success-message hidden">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Inscription réussie ! Nous vous contacterons bientôt.</span>
+            </div>
+            
+            <div class="form-container">
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="nom">Nom *</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="prenom">Prénom *</label>
+                        <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="classe">Classe / Université *</label>
+                    <input type="text" id="classe" name="classe" placeholder="Ex: L3 Informatique - USTHB" required>
+                </div>
+                
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="votre.email@exemple.dz" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telephone">Téléphone *</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="0555 12 34 56" required>
+                    </div>
+                </div>
+                
+                <button type="button" class="submit-btn" id="submitBtn">S'inscrire Maintenant</button>
+                
+                <div id="downloadSection" class="download-section hidden">
+                    <button type="button" class="download-btn" id="downloadBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Télécharger les inscriptions (JSON)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / QR Code Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Suivez-nous sur les Réseaux Sociaux</h2>
+            <p class="contact-subtitle">Scannez ce QR code pour accéder à nos pages</p>
+            
+            <div class="qr-container">
+                <svg width="200" height="200" viewBox="0 0 200 200" class="qr-code">
+                    <rect width="200" height="200" fill="white"/>
+                    <rect x="10" y="10" width="40" height="40" fill="black"/>
+                    <rect x="150" y="10" width="40" height="40" fill="black"/>
+                    <rect x="10" y="150" width="40" height="40" fill="black"/>
+                    <rect x="20" y="20" width="20" height="20" fill="white"/>
+                    <rect x="160" y="20" width="20" height="20" fill="white"/>
+                    <rect x="20" y="160" width="20" height="20" fill="white"/>
+                    <rect x="60" y="60" width="15" height="15" fill="black"/>
+                    <rect x="80" y="60" width="15" height="15" fill="white"/>
+                    <rect x="100" y="60" width="15" height="15" fill="black"/>
+                    <rect x="120" y="60" width="15" height="15" fill="white"/>
+                    <rect x="60" y="80" width="15" height="15" fill="white"/>
+                    <rect x="80" y="80" width="15" height="15" fill="black"/>
+                    <rect x="100" y="80" width="15" height="15" fill="white"/>
+                    <rect x="120" y="80" width="15" height="15" fill="black"/>
+                    <rect x="60" y="100" width="15" height="15" fill="black"/>
+                    <rect x="80" y="100" width="15" height="15" fill="white"/>
+                    <rect x="100" y="100" width="15" height="15" fill="black"/>
+                    <rect x="120" y="100" width="15" height="15" fill="white"/>
+                </svg>
+                <p class="qr-label">QR Code - Digital Campus Dz</p>
+            </div>
+            
+            <div class="social-links">
+                <a href="#" class="social-btn facebook">Facebook</a>
+                <a href="#" class="social-btn instagram">Instagram</a>
+                <a href="#" class="social-btn linkedin">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-title">Digital Campus Dz</p>
+            <p class="footer-subtitle">Votre avenir numérique commence ici</p>
+            <p class="footer-copyright">© 2024 Digital Campus Dz. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
